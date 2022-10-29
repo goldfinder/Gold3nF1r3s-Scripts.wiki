@@ -8,5 +8,6 @@ R-Reload
 Q-Holster/Unholster
 Mouse 1(Left click)-Fire
 
-## Code/Lines:
+## Information:
 
+711 lines (709 sloc)  109 KB
