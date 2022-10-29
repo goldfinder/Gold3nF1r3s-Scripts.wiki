@@ -11,6 +11,8 @@ Mouse 1(Left click)-Fire
 ## Information:
 
 711 lines (709 sloc)  109 KB
+***
+
 Weapon has 12 shots, use sparingly.
 ***
 
